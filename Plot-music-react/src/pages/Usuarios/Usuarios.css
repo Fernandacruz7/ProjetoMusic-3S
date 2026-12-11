@@ -1,0 +1,29 @@
+.abas-admin {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 22px;
+}
+
+.abas-admin button {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    border-radius: 10px;
+    background: var(--card);
+    border: 1px solid var(--borda);
+    color: #c5c0db;
+    font-size: 15px;
+}
+
+.abas-admin button.ativo {
+    background: var(--rosa);
+    border-color: var(--rosa);
+    color: var(--texto);
+}
+
+.alinhamento-botoes-perfil {
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+}

@@ -1,0 +1,10 @@
+<svg width="320" height="220" viewBox="0 0 320 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="160" cy="110" r="92" fill="#0F1123" stroke="#262A4D" stroke-width="4"/>
+  <circle cx="160" cy="110" r="74" stroke="#262A4D" stroke-width="2" stroke-dasharray="10 6"/>
+  <circle cx="160" cy="110" r="56" stroke="#262A4D" stroke-width="2"/>
+  <circle cx="160" cy="110" r="36" fill="#8B5CF6"/>
+  <circle cx="160" cy="110" r="10" fill="#070812"/>
+  <text x="52" y="122" fill="#F8FAFC" font-family="Fredoka, sans-serif" font-size="38" font-weight="700">4</text>
+  <text x="242" y="122" fill="#F8FAFC" font-family="Fredoka, sans-serif" font-size="38" font-weight="700">4</text>
+  <path d="M240 36V76C236.5 74 231.5 74.5 228 77.5C223.5 81.2 223.2 87.5 227 91.2C230.8 94.9 237.2 94.6 241.7 90.8C244.5 88.4 246 85.1 246 81.8V48L268 42V68C264.5 66 259.5 66.5 256 69.5C251.5 73.2 251.2 79.5 255 83.2C258.8 86.9 265.2 86.6 269.7 82.8C272.5 80.4 274 77.1 274 73.8V30L240 36Z" fill="#10B981"/>
+</svg>

@@ -1,0 +1,218 @@
+.area-login {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 32px 20px;
+    overflow: hidden;
+    background: var(--fundo);
+}
+
+/* MOSAICO DE ÁLBUNS AO FUNDO */
+
+.mosaico-fundo {
+    position: absolute;
+    inset: -30px;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.mosaico-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+    width: 112%;
+    height: 112%;
+    transform: rotate(-6deg) scale(1.06);
+    transform-origin: center;
+}
+
+.mosaico-tile {
+    position: relative;
+    aspect-ratio: 1 / 1;
+    border-radius: 14px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.mosaico-tile img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: saturate(1.15);
+}
+
+.mosaico-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.86);
+}
+
+.mosaico-placeholder i {
+    font-size: 2.1rem;
+    opacity: 0.9;
+}
+
+.mosaico-placeholder span {
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    opacity: 0.85;
+}
+
+.mosaico-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at center, rgba(15, 17, 35, 0.68) 0%, rgba(7, 8, 18, 0.92) 70%),
+        linear-gradient(135deg, rgba(139, 92, 246, 0.16), rgba(16, 185, 129, 0.12));
+    backdrop-filter: blur(4px);
+}
+
+/* CARD DE LOGIN */
+
+.conteudo-login {
+    position: relative;
+    z-index: 1;
+    width: 470px;
+    max-width: 100%;
+    padding: 40px 38px;
+    border-radius: 20px;
+    background: rgba(15, 17, 35, 0.86);
+    border: 1px solid rgba(139, 92, 246, 0.35);
+    box-shadow:
+        0 24px 60px rgba(0, 0, 0, 0.65),
+        0 0 60px rgba(139, 92, 246, 0.16);
+    backdrop-filter: blur(18px);
+}
+
+.login-cabecalho-marca {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.conteudo-login .descricao {
+    font-size: 1.05em;
+    color: #CBD5E1;
+    text-align: center;
+    margin-bottom: 28px;
+    line-height: 1.5;
+}
+
+.conteudo-login form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.conteudo-login .campo {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    height: 54px;
+    width: 100%;
+    padding: 0 20px;
+    margin-bottom: 16px;
+    border-radius: 12px;
+    background: var(--campo);
+    border: 1px solid var(--borda);
+    transition: border-color 0.2s;
+}
+
+.conteudo-login .campo:focus-within {
+    border-color: var(--primaria);
+}
+
+.conteudo-login .campo input,
+.conteudo-login .campo select {
+    width: 100%;
+    background: transparent;
+    color: var(--texto);
+    font-size: 1.02em;
+}
+
+.conteudo-login .campo select option {
+    background: var(--campo);
+    color: var(--texto);
+}
+
+.conteudo-login .campo input::placeholder {
+    color: var(--texto-secundario);
+}
+
+.conteudo-login .campo i {
+    font-size: 17px;
+    color: var(--esmeralda);
+}
+
+.botao-entrar {
+    height: 54px;
+    margin-top: 8px;
+    border-radius: 12px;
+    background: linear-gradient(90deg, var(--primaria) 0%, #6366F1 50%, var(--esmeralda) 100%);
+    color: var(--texto);
+    font-size: 1.1em;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    box-shadow: 0 10px 26px rgba(139, 92, 246, 0.35);
+    transition: transform 0.15s, opacity 0.2s;
+}
+
+.botao-entrar:hover:not(:disabled) {
+    opacity: 0.94;
+    transform: translateY(-1px);
+}
+
+.botao-entrar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.mensagem-cadastro {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 0.98em;
+    color: #CBD5E1;
+}
+
+.link-alternar-login {
+    background: transparent;
+    color: var(--esmeralda);
+    font-size: 1em;
+    font-weight: 600;
+    text-decoration: underline;
+}
+
+.erro-login {
+    color: #fda4af;
+    margin-bottom: 14px;
+    font-size: 0.94em;
+    text-align: center;
+}
+
+@media (max-width: 900px) {
+    .mosaico-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px) {
+    .mosaico-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .conteudo-login {
+        padding: 28px 22px;
+    }
+}

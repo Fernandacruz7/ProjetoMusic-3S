@@ -1,0 +1,34 @@
+.adicionar-genero-inline {
+    background: transparent;
+    color: var(--rosa);
+    font-size: 14px;
+    align-self: flex-start;
+    padding: 4px 0;
+}
+
+.adicionar-genero-inline:hover {
+    text-decoration: underline;
+}
+
+.pagina-musicas td a {
+    color: var(--texto);
+}
+
+.pagina-musicas td a:hover {
+    color: var(--esmeralda);
+}
+
+.botao-titulo-musica {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: transparent;
+    color: inherit;
+    font-size: inherit;
+    font-weight: inherit;
+    text-align: left;
+}
+
+.botao-titulo-musica:hover {
+    color: var(--esmeralda);
+}
